@@ -68,15 +68,15 @@
     "token",
     "api-client"
   ],
-  "author": "Your Name <your.email@example.com>",
+  "author": "Ruben Paz <rubenpazchuspe@outlook.com>",
   "license": "MIT",
-  "homepage": "https://github.com/yourusername/lbyte-authentication-service#readme",
+  "homepage": "https://github.com/rubenpazch/lbyte-authentication-service#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/lbyte-authentication-service.git"
+    "url": "git+https://github.com/rubenpazch/lbyte-authentication-service.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/lbyte-authentication-service/issues"
+    "url": "https://github.com/rubenpazch/lbyte-authentication-service/issues"
   },
   "publishConfig": {
     "access": "public"

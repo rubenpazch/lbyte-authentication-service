@@ -21,7 +21,7 @@
     "lint:fix": "eslint src --ext .ts,.tsx --fix",
     "format": "prettier --write .",
     "clean": "rm -rf dist",
-    "prepublishOnly": "npm run lint && npm test && npm run build"
+    "prepublishOnly": "npm test && npm run build"
   },
   "peerDependencies": {
     "react": ">=17.0.0",

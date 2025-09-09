@@ -5,6 +5,11 @@
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
   "description": "Shared Authentication Service for React microfrontends (single-spa compatible)",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "npm run clean && webpack --mode production && tsc --emitDeclarationOnly",
     "build:watch": "webpack --mode development --watch",
@@ -15,7 +20,8 @@
     "lint": "eslint src --ext .ts,.tsx",
     "lint:fix": "eslint src --ext .ts,.tsx --fix",
     "format": "prettier --write .",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run lint && npm test && npm run build"
   },
   "peerDependencies": {
     "react": ">=17.0.0",
@@ -55,8 +61,24 @@
     "react",
     "microfrontend",
     "single-spa",
-    "service"
+    "service",
+    "typescript",
+    "auth",
+    "jwt",
+    "token",
+    "api-client"
   ],
-  "author": "",
-  "license": "MIT"
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/lbyte-authentication-service#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/lbyte-authentication-service.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/lbyte-authentication-service/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

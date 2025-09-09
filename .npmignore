@@ -1,0 +1,54 @@
+# Source files
+src/
+demo/
+examples/
+
+# Development files
+webpack.config.js
+webpack.demo.config.js
+tsconfig.json
+tsconfig.demo.json
+jest.config.js
+.eslintrc.json
+.prettierrc
+babel.config.js
+
+# Documentation (except README.md)
+LOCAL_DEVELOPMENT.md
+
+# Test files
+**/*.test.tsx
+**/*.test.ts
+**/__tests__/
+
+# Development dependencies
+node_modules/
+coverage/
+.nyc_output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Git
+.git/
+.gitignore

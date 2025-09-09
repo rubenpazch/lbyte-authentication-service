@@ -5,9 +5,9 @@ This guide explains how to use the shared authentication library locally in othe
 ## 🔧 Method 1: npm link (Recommended for Development)
 
 ### Step 1: Link the library
-In your lbyte-authentication-service package directory:
+In your lbyte-authentication-service directory:
 ```bash
-cd /Users/rubenpaz/personal/lbyte-authentication-service/packages/lbyte-authentication-service
+cd /Users/rubenpaz/personal/lbyte-authentication-service
 npm link
 ```
 

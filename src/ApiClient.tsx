@@ -81,7 +81,22 @@ export class ApiClient {
       },
     };
 
-    const response = await fetch(`${this.baseURL}${endpoint}`, config);
+    // Construct the full URL properly
+    let fullUrl: string;
+    if (endpoint.startsWith('http://') || endpoint.startsWith('https://')) {
+      // If endpoint is already a full URL, use it as is
+      fullUrl = endpoint;
+    } else if (this.baseURL.startsWith('http://') || this.baseURL.startsWith('https://')) {
+      // If baseURL is a full URL, combine properly
+      const base = this.baseURL.endsWith('/') ? this.baseURL.slice(0, -1) : this.baseURL;
+      const path = endpoint.startsWith('/') ? endpoint : `/${endpoint}`;
+      fullUrl = `${base}${path}`;
+    } else {
+      // Legacy behavior for relative URLs
+      fullUrl = `${this.baseURL}${endpoint}`;
+    }
+
+    const response = await fetch(fullUrl, config);
 
     // Handle 401 - token expired
     if (response.status === 401) {

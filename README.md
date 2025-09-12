@@ -477,6 +477,23 @@ npm run format
 
 MIT
 
+## 📋 Changelog
+
+### v1.0.1 (2025-09-11)
+- **Fixed**: ApiClient URL construction for full URLs with ports
+- **Fixed**: Automatic `/api` prefix being added to all requests  
+- **Enhanced**: Smart URL concatenation that handles both full URLs and relative paths
+- **Added**: Comprehensive URL construction tests
+- **Improved**: Documentation with URL construction examples
+
+### v1.0.0 (2025-09-11)
+- Initial release
+- React Context-based authentication service
+- HTTP client with automatic token handling
+- TypeScript support
+- Single-spa and microfrontend compatibility
+- Comprehensive test coverage
+
 ## 🤝 Contributing
 
 1. Fork the repository
